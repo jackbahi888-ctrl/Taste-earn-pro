@@ -1,0 +1,8 @@
+{
+  "name": "Remix TrustEarn 3D Pro",
+  "description": "Complete micro-jobs, browse the marketplace, and shop online using this all-in-one earning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
